@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Khon Kaen Street & Craft — ร้านแฟชั่นขอนแก่นสไตล์ท้องถิ่นสมัยใหม่">
+  <title>Khon Kaen Street & Craft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="หน้าแรก">
+        <span class="brand-mark">K</span>
+        <span class="brand-copy"><strong>KHON KAEN</strong><small>Street &amp; Craft</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="เปิดเมนู" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="เมนูหลัก">
+        <a href="#home" class="active">หน้าแรก</a>
+        <a href="#products">สินค้า</a>
+        <a href="#about">เกี่ยวกับเรา</a>
+        <a href="#contact">ติดต่อร้าน</a>
+      </nav>
+
+      <button class="cart-button" id="cartButton" type="button" aria-label="เปิดตะกร้า">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H6M9.5 21a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm8 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg" role="img" aria-label="แฟชั่นสไตล์ขอนแก่น"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">LOCAL STYLE · KHON KAEN</p>
+        <h1>สไตล์ขอนแก่น<br><span>ที่เป็นตัวคุณ</span></h1>
+        <p class="hero-lead">เลือกชิ้นที่ใช่ จากเสื้อผ้าท้องถิ่นผสมกลิ่นอายเมืองใหญ่ พร้อมดีไซน์ที่คุมสไตล์ได้ทุกวัน</p>
+        <a class="primary-button" href="#products">เลือกชมสินค้า <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">OUR COLLECTION</p>
+            <h2>สินค้าขายดีประจำสัปดาห์</h2>
+          </div>
+          <p class="collection-note">ดีไซน์ร่วมสมัย · ใส่สบาย · ทำในไทย</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="กรองหมวดหมู่สินค้า">
+          <button class="filter-button active" type="button" data-filter="all">ทั้งหมด</button>
+          <button class="filter-button" type="button" data-filter="tops">เสื้อยืด / เสื้อเชิ้ต</button>
+          <button class="filter-button" type="button" data-filter="bottoms">กางเกง / กระโปรง</button>
+          <button class="filter-button" type="button" data-filter="woven">คอลเลกชันผ้าทอขอนแก่น</button>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1000&q=85" alt="ร้านผ้าและเสื้อผ้าสไตล์ท้องถิ่น">
+          <div class="image-caption">#KKFashionStory</div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow dark">ABOUT US</p>
+          <h2>แฟชั่นขอนแก่น<br>จากรากฐานสู่เมืองสมัยใหม่</h2>
+          <p>เรารวบรวมผ้าไทยและไอเดียดีไซน์จากรากเหง้าอีสาน มาตีความใหม่ให้เข้ากับไลฟ์สไตล์คนเมือง ทุกชิ้นถูกคัดสรรเรื่องเนื้อผ้า การตัดเย็บ และความต่างที่ยืนตัวได้</p>
+          <div class="values">
+            <div><strong>01</strong><span>ดีไซน์เฉพาะตัว</span></div>
+            <div><strong>02</strong><span>วัสดุคุณภาพ</span></div>
+            <div><strong>03</strong><span>ผลิตในเมืองไทย</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-section" id="contact">
+      <div class="container">
+        <div class="store-heading">
+          <div>
+            <p class="eyebrow dark">VISIT OUR STORE</p>
+            <h2>เยี่ยมชมหน้าร้าน</h2>
+          </div>
+        </div>
+        <div class="store-grid">
+          <div class="store-info">
+            <h3>Khon Kaen Street &amp; Craft</h3>
+            <p class="address">ย่านกังสดาล / หลัง มข. อำเภอเมืองขอนแก่น จังหวัดขอนแก่น</p>
+            <div class="info-row"><span>เวลาเปิดร้าน</span><strong>จันทร์–อาทิตย์ 10:00–19:30 น.</strong></div>
+            <div class="info-row"><span>โทรศัพท์</span><a href="tel:+66812345678">081-234-5678</a></div>
+            <div class="info-row"><span>Line Official</span><a href="https://line.me/R/ti/p/@khonkaenstyle" target="_blank" rel="noopener">@khonkaenstyle</a></div>
+            <div class="delivery">
+              <strong>บริการจัดส่ง</strong>
+              <p>นัดรับหน้าร้านในเมืองขอนแก่น · ส่งด่วน Grab · ส่งพัสดุทั่วประเทศ</p>
+            </div>
+            <div class="socials" aria-label="โซเชียลมีเดีย">
+              <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+              <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+              <a href="https://line.me/R/ti/p/@khonkaenstyle" target="_blank" rel="noopener">Line</a>
+            </div>
+          </div>
+          <div class="map-wrap">
+            <iframe title="แผนที่อำเภอเมืองขอนแก่น" src="https://www.google.com/maps?q=Muang+Khon+Kaen+District,+Khon+Kaen&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark">K</span>
+        <span class="brand-copy"><strong>KHON KAEN</strong><small>Street &amp; Craft</small></span>
+      </a>
+      <p>© <span id="year"></span> Khon Kaen Street &amp; Craft. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="https://facebook.com" target="_blank" rel="noopener">FB</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener">IG</a>
+        <a href="https://line.me/R/ti/p/@khonkaenstyle" target="_blank" rel="noopener">LINE</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ตัวปิดหน้าต่างตะกร้าและปุ่มปิดรายละเอียด -->
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="ตะกร้าสินค้า">
+    <div class="drawer-header">
+      <h2>ตะกร้าสินค้า <span id="drawerCount">(0)</span></h2>
+      <button class="icon-button" id="closeCart" type="button" aria-label="ปิดตะกร้า">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="subtotal"><span>ยอดรวม</span><strong id="cartTotal">฿0</strong></div>
+      <button class="checkout-button" id="copyOrder" type="button">คัดลอกข้อความสั่งซื้อ</button>
+      <a class="line-button" id="lineOrder" href="https://line.me/R/ti/p/@khonkaenstyle" target="_blank" rel="noopener">สั่งซื้อผ่าน Line</a>
+    </div>
+  </aside>
+
+  <div class="detail-modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle" aria-hidden="true">
+    <button class="icon-button modal-close" id="closeDetail" type="button" aria-label="ปิดรายละเอียด">×</button>
+    <div id="detailContent"></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
